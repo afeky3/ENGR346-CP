@@ -18,11 +18,11 @@ Efficiency is the energy delivered during one tank volume divided by the energy 
 
 | Step | What was run | Folder |
 |---|---|---|
-| 1 | Open inlet pipe at 5, 10 and 15 L/min | [results/step1_flow_5_10_15](results/step1_flow_5_10_15) |
-| 2 | Open inlet pipe up to 45 L/min | [results/step2_flow_up_to_45](results/step2_flow_up_to_45) |
-| 3 | Diffuser with 20 downward holes of 15 mm, 5 to 45 L/min | [results/step3_diffuser_20x15mm](results/step3_diffuser_20x15mm) |
+| 1 | Open inlet pipe at 5, 10 and 15 L/min | [0.12/step1_flow_5_10_15](0.12/step1_flow_5_10_15) |
+| 2 | Open inlet pipe up to 45 L/min | [0.12/step2_flow_up_to_45](0.12/step2_flow_up_to_45) |
+| 3 | Diffuser with 20 downward holes of 15 mm, 5 to 45 L/min | [0.12/step3_diffuser_20x15mm](0.12/step3_diffuser_20x15mm) |
 
-![Open pipe and diffuser](results/step3_diffuser_20x15mm/open_pipe_vs_diffuser.png)
+![Open pipe and diffuser](0.12/step3_diffuser_20x15mm/open_pipe_vs_diffuser.png)
 
 Step 1 also holds the comparison with experiments (`validation_2d.png`) and the fields at exact times of 60, 150, 300, 600 and 1800 s (`exact_times/`).
 
@@ -52,7 +52,7 @@ out = solve_tank_2d(tank_case('Q', 20));   % 20 L/min, open pipe
 out.eta                                    % discharge efficiency
 ```
 
-New figures are written to `code/model_2d/results`. The folder `results` at the top holds the final set.
+New figures are written to `code/model_2d/results`. The folder `0.12` at the top holds the final set. It is named after the inlet height, 0.12 m.
 
 | File | Purpose |
 |---|---|
