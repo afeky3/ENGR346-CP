@@ -1,0 +1,6 @@
+Flow_Lmin,Inlet,Time_one_volume_s,Inlet_speed_ms,Efficiency,Time_Tout_below_55p5C_s,t_star_Tout_below_55p5C
+5,Open pipe,1800,0.142,0.893,1373,0.76
+10,Open pipe,900,0.285,0.872,679,0.75
+15,Open pipe,600,0.427,0.843,413,0.69
+30,Open pipe,300,0.854,0.77,150,0.5
+45,Open pipe,200,1.281,0.72,74,0.37
