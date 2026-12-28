@@ -62,20 +62,18 @@ ENGR346-CP/
 
 ## Which code made which result
 
-```mermaid
-flowchart LR
-    A[tank_case.m<br/>settings] --> B[solve_tank_2d.m<br/>solver]
-    B --> C[run_case.m]
-    B --> D[run_times.m]
-    E[exp_i1o1.m<br/>experiment] --> C
-    C --> F[results/f*, e*, dif_*.mat]
-    D --> G[results/times_*.mat]
-    F --> H[make_figures.m]
-    F --> I[run_steps_2_3.m]
-    G --> J[export_times.m]
-    H --> K[0.12/step1]
-    J --> L[0.12/step1/exact_times]
-    I --> M[0.12/step2 and step3]
+```text
+tank_case.m (settings) ──► solve_tank_2d.m (solver)
+                                 │
+        ┌────────────────────────┴───────────────┐
+        ▼                                        ▼
+   run_case.m  ◄── exp_i1o1.m (experiment)   run_times.m
+        │                                        │
+        ▼                                        ▼
+   f*, e*, dif_*  (.mat)                     times_*  (.mat)
+        │                                        │
+        ├──► make_figures.m   ──► step1          └──► export_times.m ──► step1/exact_times
+        └──► run_steps_2_3.m  ──► step2, step3
 ```
 
 | Results in `0.12` | Script | Solved cases it reads |
