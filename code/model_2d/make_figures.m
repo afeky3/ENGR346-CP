@@ -23,7 +23,7 @@ for i = 1:3
     prn(Qs(i),'1D', ts, To, mean(To-288.15)/45)
 end
 fprintf('\nChecks and sensitivity (2-D)\n  case        grid      eta    Tout(t*=1) C  RMS dT profile vs reference [K]\n')
-L = {'f15_48','f15';'f15','f15_96';'f15_cfl','f15_48';'f15_z90','f15_48';'f15_z150','f15_48'; ...
+L = {'f15_48','f15';'f15','f15_96';'f15_cfl','f15_48';...
      'f5_48','f5';'f5_loss','f5_48';'f10_48','f10';'f15_96','f15_96';'f15_d2','f15'};
 for k = 1:size(L,1)
     a = R(L{k,1});  b = R(L{k,2});

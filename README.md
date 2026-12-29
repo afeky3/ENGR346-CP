@@ -137,7 +137,6 @@ The number after the first letters is the flow rate in L/min. The grid is 64 × 
 | `f5_48`, `f10_48`, `f15_48` | Coarse grid, 48 × 90 |
 | `f15_96` | Fine grid, 96 × 180 |
 | `f15_cfl` | Half the time-step limit, 48 × 90 |
-| `f15_z90`, `f15_z150` | Inlet axis at 90 and 150 mm, 48 × 90 |
 | `f5_loss` | Side wall with heat loss, 5 W/m²K, 48 × 90 |
 | `f15_d2` | Port diameter doubled to 54.6 mm |
 
